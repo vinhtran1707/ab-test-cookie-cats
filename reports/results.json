@@ -1,0 +1,86 @@
+{
+  "data_quality": {
+    "rows": 90189,
+    "distinct_users": 90189,
+    "null_rounds": 0,
+    "max_rounds": 49854,
+    "p999_rounds": 1073.6240000000107
+  },
+  "assignment": {
+    "control_users": 44700,
+    "treatment_users": 45489,
+    "srm_chi2": 6.9024049496058275,
+    "srm_p": 0.008607987810836262
+  },
+  "power": {
+    "baseline_d7": 0.19020134228187918,
+    "mde_d7_abs": 0.007354622543033183,
+    "users_per_group_for_1pt_d7": 24660
+  },
+  "d7_retention": {
+    "rate_a": 0.19020134228187918,
+    "rate_b": 0.18200004396667327,
+    "abs_diff": -0.008201298315205913,
+    "rel_diff": -0.043119034896460164,
+    "ci_low": -0.013281552418885545,
+    "ci_high": -0.0031210442115262808,
+    "z": -3.164358912748191,
+    "p_value": 0.001554249975614329,
+    "prob_treatment_better": 0.00069
+  },
+  "d1_retention": {
+    "rate_a": 0.4481879194630872,
+    "rate_b": 0.44228274967574577,
+    "abs_diff": -0.005905169787341458,
+    "rel_diff": -0.01317565585974659,
+    "ci_low": -0.012392439449445217,
+    "ci_high": 0.0005820998747623016,
+    "z": -1.7840862247974725,
+    "p_value": 0.07440965529691913,
+    "prob_treatment_better": 0.03664
+  },
+  "d7_bootstrap": {
+    "diff": -0.008201298315205913,
+    "ci_low": -0.012973868267584695,
+    "ci_high": -0.0032736033167396197
+  },
+  "guardrail_median_rounds": {
+    "control": 17.0,
+    "treatment": 16.0,
+    "diff": -1.0,
+    "ci_low": -1.0,
+    "ci_high": 0.0
+  },
+  "segments_exploratory": [
+    {
+      "segment": "under 30 rounds",
+      "control_users": 28044,
+      "treatment_users": 28876,
+      "control_d7": 0.042575952075310224,
+      "treatment_d7": 0.039305998060673225,
+      "abs_diff": -0.0032699540146369985,
+      "p_value": 0.04896787766058105,
+      "p_holm": 0.0979357553211621
+    },
+    {
+      "segment": "30 to 99 rounds",
+      "control_users": 10488,
+      "treatment_users": 10265,
+      "control_d7": 0.2784134248665141,
+      "treatment_d7": 0.25669751583049194,
+      "abs_diff": -0.021715909036022163,
+      "p_value": 0.000411310321635323,
+      "p_holm": 0.001233930964905969
+    },
+    {
+      "segment": "100+ rounds",
+      "control_users": 6168,
+      "treatment_users": 6348,
+      "control_d7": 0.711413748378729,
+      "treatment_d7": 0.7103024574669187,
+      "abs_diff": -0.001111290911810281,
+      "p_value": 0.890952341379925,
+      "p_holm": 0.890952341379925
+    }
+  ]
+}
